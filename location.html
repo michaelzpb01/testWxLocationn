@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <div id="app"><!--app-html--></div>
+  </body>
+</html>
+<script>
+  if ("geolocation" in navigator) {
+    navigator.geolocation.getCurrentPosition(function(position) {
+        console.log("Latitude: " + position.coords.latitude + ", Longitude: " + position.coords.longitude);
+    }, function() {
+        console.log("Error occurred.");
+    });
+  } else {
+      console.log("Geolocation is not supported by this browser.");  
+  }
+</script>
